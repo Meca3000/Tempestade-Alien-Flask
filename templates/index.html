@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempestade Alienígena</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="startScreen">
+        <h1>⚡ INVASÃO ALIENÍGENA ⚡</h1>
+        <p>Clique para lançar raios e destruir os monstros!</p>
+        <button class="playButton" onclick="startGame()">▶ JOGAR</button>
+    </div>
+
+    <div id="score" style="display: none;">Pontos: 0</div>
+    <div id="lives" style="display: none;">💀 x 3</div>
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="gameOver">
+        <h1>💀 GAME OVER 💀</h1>
+        <p id="finalScore" style="font-size: 32px; margin: 20px 0;">Pontuação Final: 0</p>
+        <button class="playButton" onclick="restartGame()">🔄 JOGAR NOVAMENTE</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
